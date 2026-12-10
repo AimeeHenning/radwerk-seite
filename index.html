@@ -31,6 +31,10 @@ table{border-collapse:collapse}
 td{padding:2px 14px 2px 0;vertical-align:top}
 ol.steps{padding-left:22px}
 .stelle{background:var(--koralle);color:var(--nacht);padding:20px;border-radius:4px}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:center;margin-bottom:24px}
+.team figure{margin:0;position:relative}
+.team img{width:100%;height:auto;display:block;border-radius:4px}
+.team .ki{position:absolute;right:8px;bottom:8px;background:rgba(6,13,24,.8);color:#fff;font-size:13px;font-weight:600;padding:2px 8px;border-radius:4px}
 form{display:grid;gap:12px;max-width:520px}
 label{font-weight:600}
 input{width:100%;padding:10px;border:1px solid #9aa5b8;border-radius:4px;font:inherit}
@@ -96,6 +100,10 @@ footer a{color:#5cc8ff}
 <section id="karriere">
  <div class="wrap">
   <h2>Karriere</h2>
+  <div class="team">
+   <figure><img src="bilder/Gemini_Generated_Image_Gruppenbild.jpeg" alt="Das Radwerk-Team in der Werkstatt: sieben Personen vor einer Werkzeugwand, in der Mitte ein aufgehängtes Rad" width="1376" height="768" loading="lazy"><span class="ki">KI-generiert</span></figure>
+   <div><h3>Das Team von Radwerk Mitte</h3><p>In unseren Werkstätten und im Verkauf arbeiten erfahrene Mechaniker, Beraterinnen und Berater Hand in Hand. Wer ein Rad nicht reparieren kann, sagt es ehrlich. Wer etwas weiß, zeigt es den anderen. So lernen bei uns auch Neue schnell am Rad.</p></div>
+  </div>
   <div class="stelle"><h3>Wir suchen Zweiradmechatroniker:innen</h3><p>Für unsere Werkstätten in Kassel und Göttingen. Neue schauen bei uns erst zu und lernen dann am Rad. Schreiben Sie uns ein paar Zeilen an <a href="mailto:karriere@radwerk-mitte.example" style="color:#0a1424">karriere@radwerk-mitte.example</a>.</p></div>
  </div>
 </section>
