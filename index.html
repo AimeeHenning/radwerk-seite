@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radwerk Mitte · E-Bikes und Fahrräder aus Kassel und Göttingen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blau:#1f5fbf;--nacht:#060d18;--koralle:#ff6b4a;--grau:#f5f7fa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:17px;line-height:1.5;color:var(--nacht);background:#fff}
+a{color:var(--blau)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid #e3e7ee;background:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+header img{height:40px;width:auto;display:block}
+nav a{margin-left:18px;text-decoration:none;font-weight:600}
+nav a:first-child{margin-left:0}
+section{padding:56px 0}
+section:nth-of-type(even){background:var(--grau)}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.15;font-weight:800;margin:0 0 16px}
+h2{font-size:28px;font-weight:800;margin:0 0 16px;color:var(--blau)}
+h3{font-size:20px;margin:0 0 8px}
+.btn{display:inline-block;background:var(--blau);color:#fff;font-weight:600;padding:12px 22px;border-radius:4px;text-decoration:none;border:0;font-size:17px;cursor:pointer;font-family:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #e3e7ee;border-radius:4px;padding:20px}
+.status{display:inline-flex;align-items:center;gap:6px;font-weight:600}
+.status svg{width:20px;height:20px}
+table{border-collapse:collapse}
+td{padding:2px 14px 2px 0;vertical-align:top}
+ol.steps{padding-left:22px}
+.stelle{background:var(--koralle);color:var(--nacht);padding:20px;border-radius:4px}
+form{display:grid;gap:12px;max-width:520px}
+label{font-weight:600}
+input{width:100%;padding:10px;border:1px solid #9aa5b8;border-radius:4px;font:inherit}
+#danke{display:none;font-weight:600}
+footer{background:var(--nacht);color:#fff;padding:32px 0;font-size:15px}
+footer a{color:#5cc8ff}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <img src="bilder/radwerk-mitte-wortmarke-icon.svg" alt="Radwerk Mitte">
+  <nav><a href="#filialen">Filialen</a><a href="#werkstatt">Werkstatt</a><a href="#dienstrad">Dienstrad</a><a href="#karriere">Karriere</a></nav>
+ </div>
+</header>
+<main>
+<section>
+ <div class="wrap">
+  <h1>Räder, die zu Ihnen passen. Ehrlich beraten seit 1989.</h1>
+  <p>Wir schauen erst an, dann sagen wir, was nötig ist. Und wenn ein Rad noch zwei Jahre hält, bekommt es zwei Jahre.</p>
+  <a class="btn" href="#filialen">Beratung anfragen</a>
+ </div>
+</section>
+<section id="filialen">
+ <div class="wrap">
+  <h2>Unsere Filialen</h2>
+  <div class="grid">
+   <div class="card"><h3>Kassel</h3><p>Beispielstraße 1, Kassel</p>
+    <table><tr><td>Mo bis Fr</td><td>9:00 bis 18:00 Uhr</td></tr><tr><td>Sa</td><td>9:00 bis 14:00 Uhr</td></tr></table></div>
+   <div class="card"><h3>Göttingen</h3><p>Beispielstraße 1, Göttingen</p>
+    <table><tr><td>Mo bis Fr</td><td>9:00 bis 18:00 Uhr</td></tr><tr><td>Sa</td><td>9:00 bis 14:00 Uhr</td></tr></table></div>
+  </div>
+  <p><small>Öffnungszeiten sind Beispielwerte für die Übung.</small></p>
+ </div>
+</section>
+<section id="werkstatt">
+ <div class="wrap">
+  <h2>Werkstatt</h2>
+  <p>Inspektion, Reparatur, Akku-Check und Umbau für E-Bikes und Fahrräder aller Marken. Rufen Sie an oder kommen Sie vorbei, wir nennen Ihnen einen Termin und sagen vorher, was es kostet.</p>
+  <p class="status"><svg viewBox="0 0 24 24" fill="none" stroke="#1f5fbf" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg> Reparieren vor Ersetzen</p>
+ </div>
+</section>
+<section id="dienstrad">
+ <div class="wrap">
+  <h2>Dienstrad für Firmen</h2>
+  <p>Für Firmen, Kliniken und Kommunen. So läuft es bei uns:</p>
+  <ol class="steps">
+   <li>Sie fragen an, wir melden uns mit einem Vorschlag.</li>
+   <li>Ihre Beschäftigten probieren die Räder in Kassel oder Göttingen aus.</li>
+   <li>Wir liefern, warten und reparieren während der ganzen Laufzeit.</li>
+  </ol>
+  <p>Ihre Ansprechperson: Dilan Aydın, Vertrieb B2B</p>
+  <form id="anfrage">
+   <div><label for="name">Name</label><input id="name" required></div>
+   <div><label for="firma">Firma</label><input id="firma" required></div>
+   <div><label for="mail">Mail</label><input id="mail" type="email" required></div>
+   <div><label for="anzahl">Anzahl Räder</label><input id="anzahl" type="number" min="1" required></div>
+   <button class="btn" type="submit">Anfrage senden</button>
+   <p id="danke">Danke! Wir melden uns innerhalb von zwei Werktagen.</p>
+  </form>
+ </div>
+</section>
+<section id="karriere">
+ <div class="wrap">
+  <h2>Karriere</h2>
+  <div class="stelle"><h3>Wir suchen Zweiradmechatroniker:innen</h3><p>Für unsere Werkstätten in Kassel und Göttingen. Neue schauen bei uns erst zu und lernen dann am Rad. Schreiben Sie uns ein paar Zeilen an <a href="mailto:karriere@radwerk-mitte.example" style="color:#0a1424">karriere@radwerk-mitte.example</a>.</p></div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <p>Radwerk Mitte GmbH · Beispielstraße 1, Kassel · <a href="mailto:info@radwerk-mitte.example">info@radwerk-mitte.example</a> · Impressum (Platzhalter)</p>
+  <p>Fiktive Übungsfirma. Alle Personen, Zahlen und Kunden sind erfunden.</p>
+ </div>
+</footer>
+<script>
+document.getElementById('anfrage').addEventListener('submit',function(e){e.preventDefault();document.getElementById('danke').style.display='block';});
+</script>
+</body>
+</html>
